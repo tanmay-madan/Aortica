@@ -19,8 +19,5 @@ ENV/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Course viva notes, study guides, and personal exam prep
-docs/
-features.md
 
-extra/
+
