@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="#-highlights">Highlights</a> ·
-  <a href="#-demo">Demo</a> ·
-  <a href="#-gallery">Gallery</a> ·
-  <a href="#-quick-start">Quick start</a> ·
-  <a href="#-how-it-works">How it works</a> ·
-  <a href="#-results">Results</a> ·
-  <a href="#-project-structure">Structure</a>
+  <a href="#highlights">Highlights</a> ·
+  <a href="#demo">Demo</a> ·
+  <a href="#gallery">Gallery</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#results">Results</a> ·
+  <a href="#project-structure">Structure</a>
 </p>
 
 ---
@@ -30,53 +30,53 @@ All of the intelligence is written from first principles: the fuzzy inference en
 > [!IMPORTANT]
 > Aortica is a research prototype, **not a medical device**. Risk tiers, test costs and recommendations are simulated parameters, not clinical advice.
 
-## ✦ Highlights
+## Highlights
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🩺 Live clinical brief**<br>
+**Live clinical brief**<br>
 A plain-language summary of the patient, a risk spectrum and status chips for each vital. It updates as you move the sliders.
 
-**🧠 Four reasoning engines**<br>
+**Four reasoning engines**<br>
 Mamdani fuzzy inference (16 guideline rules), Sugeno TSK, a NumPy neural network (5 → 16 → 8 → 1) and a blended composite score.
 
-**🔍 Explainability built in**<br>
+**Explainability built in**<br>
 Every fired rule with its strength and clinical rationale, a 3D fuzzy control surface, and three defuzzification methods side by side.
 
-**🧭 Diagnostic planning**<br>
+**Diagnostic planning**<br>
 A\* search finds the lowest-cost route to diagnostic certainty. It is benchmarked against Greedy best-first search and hill climbing, with a proof that its heuristic is admissible.
 
 </td>
 <td width="50%" valign="top">
 
-**📉 What-if scenario planner**<br>
+**What-if scenario planner**<br>
 Set treatment targets and a waterfall chart shows how much each intervention lowers risk.
 
-**🎯 Risk drivers**<br>
+**Risk drivers**<br>
 A sensitivity chart ranks which vital moves this patient's risk the most.
 
-**👥 Patients like this one**<br>
+**Patients like this one**<br>
 The 20 most similar patients in the cohort, and how many of them had heart disease.
 
-**🧬 Model tuning**<br>
+**Model tuning**<br>
 A genetic algorithm selects biomarkers, and particle swarm optimisation tunes the fuzzy membership boundaries. Both show live convergence charts.
 
-**📄 Exports**<br>
+**Exports**<br>
 An HTML patient report, a session patient register and filtered cohort data as CSV.
 
 </td>
 </tr>
 </table>
 
-## ▶ Demo
+## Demo
 
 <p align="center">
   <img src="docs/demo.gif" alt="Aortica demo" width="100%">
 </p>
 
-## 🖼 Gallery
+## Gallery
 
 | | |
 |:---:|:---:|
@@ -87,10 +87,10 @@ An HTML patient report, a session patient register and filtered cohort data as C
 | <img src="docs/screenshots/predictive_model.png" alt="Predictive model"> | <img src="docs/screenshots/model_tuning.png" alt="Model tuning"> |
 | **Predictive model**: live forward pass, ROC, training curves | **Model tuning**: genetic algorithm and particle swarm |
 
-## ⚡ Quick start
+## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/aortica.git
+git clone https://github.com/tanmay-madan/aortica.git
 cd aortica
 python -m venv .venv
 .venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
@@ -106,7 +106,7 @@ python -m unittest discover -s tests -v
 
 Everything runs locally: no API keys, no cloud services, no database.
 
-## ⚙ How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -132,7 +132,7 @@ flowchart LR
 | Genetic algorithm | Finds compact biomarker panels | fitness = CV accuracy − γ · (features used / total) |
 | Particle swarm | Tunes fuzzy set boundaries | v ← w·v + c₁r₁(pBest − x) + c₂r₂(gBest − x) |
 
-## 📊 Results
+## Results
 
 Neural network on a 25% hold-out of the UCI Cleveland Heart Disease dataset (303 patients, seed 42):
 
@@ -142,7 +142,7 @@ Neural network on a 25% hold-out of the UCI Cleveland Heart Disease dataset (303
 
 Recall is the priority in cardiac screening, because a missed diagnosis costs more than a false alarm. The genetic algorithm finds an 8-biomarker panel that reaches **86.5%** cross-validated accuracy.
 
-## 🗂 Project structure
+## Project structure
 
 ```text
 aortica/
@@ -165,14 +165,14 @@ aortica/
 └── .github/workflows/         # CI: runs the tests on every push
 ```
 
-## 🛠 Built with
+## Built with
 
 **Python** · **NumPy** · **pandas** · **scikit-learn** (logistic regression for GA fitness only) · **Plotly** · **Streamlit**
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 The dataset is the [UCI Heart Disease (Cleveland)](https://archive.ics.uci.edu/dataset/45/heart+disease) dataset, from Janosi, Steinbrunn, Pfisterer and Detrano (1988). The clinical cut-offs follow the AHA/ACC 2017 (blood pressure), NCEP ATP III (cholesterol) and ADA (glucose) guidelines.
 
-## 📄 License
+## License
 
 Released under the [MIT License](LICENSE).
