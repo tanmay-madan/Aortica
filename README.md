@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+    <a href="https://aortica-heart.streamlit.app/"><img alt="Live demo"             src="https://img.shields.io/badge/Live%20demo-Open%20app-7A2333?style=flat-square&logo=streamlit&logoColor=white"> </a>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-14213D?style=flat-square&logo=python&logoColor=white">
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-1.50%2B-7A2333?style=flat-square&logo=streamlit&logoColor=white">
   <img alt="Plotly" src="https://img.shields.io/badge/Plotly-interactive-1F4E79?style=flat-square&logo=plotly&logoColor=white">
@@ -70,7 +71,7 @@ An HTML patient report, a session patient register and filtered cohort data as C
 </tr>
 </table>
 
-##▶️Demo
+▶️Demo
 
 <p align="center">
   <img src="docs/demo.gif" alt="Aortica demo" width="100%">
