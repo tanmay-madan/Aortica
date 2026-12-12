@@ -89,7 +89,7 @@ An HTML patient report, a session patient register and filtered cohort data as C
 | **Predictive model**: live forward pass, ROC, training curves | **Model tuning**: genetic algorithm and particle swarm |
 
 ## Quick start
-
+Try it online at **[aortica-heart.streamlit.app](https://aortica-heart.streamlit.app/)**, or run it locally:
 ```bash
 git clone https://github.com/tanmay-madan/aortica.git
 cd aortica
