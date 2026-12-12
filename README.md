@@ -70,7 +70,7 @@ An HTML patient report, a session patient register and filtered cohort data as C
 </tr>
 </table>
 
-## Demo
+##▶️Demo
 
 <p align="center">
   <img src="docs/demo.gif" alt="Aortica demo" width="100%">
